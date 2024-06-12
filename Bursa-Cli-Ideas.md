@@ -1,8 +1,7 @@
-
-# Bursa CLI Interface ideas
-
 Just collecting from existing cli tooling and trying to come up with an
 interface for bursa.
+
+# cardano-wallet
 
 [cardano-wallet](https://github.com/cardano-foundation/cardano-wallet)
 
